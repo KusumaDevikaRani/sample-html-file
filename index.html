@@ -3,13 +3,172 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Website</title>
+    <meta name="description" content="A bright little corner of the web for ideas, inspiration, and your next great beginning.">
+    <title>Brightside — Make room for better days</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <script src="main.js" defer></script>
 </head>
 <body>
-    <h1>Welcome to My Website</h1>
-    <p>This is a simple HTML website.</p>
-    <button onclick="showMessage()">Click Me</button>
+    <header class="site-header">
+        <a class="brand" href="#home" aria-label="Brightside home">
+            <span class="brand-mark">b</span> brightside
+        </a>
+
+        <button
+            class="menu-toggle"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="main-nav"
+            type="button"
+        >
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+            <a href="#story">Our story</a>
+            <a href="#offerings">What we do</a>
+            <a class="nav-cta" href="#contact">
+                Say hello <span aria-hidden="true">↗</span>
+            </a>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">
+                    <span class="sparkle">✳</span> A little more possibility
+                </p>
+
+                <h1>Make room for<br><span>better days.</span></h1>
+
+                <p class="hero-description">
+                    Good ideas start with a fresh perspective. We help turn the
+                    things you imagine into things you can see, share, and feel
+                    proud of.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="button button-dark" href="#story">
+                        Get to know us <span aria-hidden="true">→</span>
+                    </a>
+                    <a class="text-link" href="#offerings">Explore what we do</a>
+                </div>
+
+                <div class="social-proof">
+                    <div class="avatar-stack" aria-hidden="true">
+                        <span>J</span>
+                        <span>M</span>
+                        <span>A</span>
+                    </div>
+                    <p>
+                        <strong>Good things happen</strong><br>
+                        when we make them together.
+                    </p>
+                </div>
+            </div>
+
+            <div
+                class="hero-art"
+                aria-label="Abstract sunshine illustration"
+                role="img"
+            >
+                <div class="sun"></div>
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="art-note note-top">a fresh start</div>
+                <div class="art-note note-bottom">
+                    you've got this <span>✦</span>
+                </div>
+                <div class="art-flower flower-one">✿</div>
+                <div class="art-flower flower-two">✳</div>
+            </div>
+
+            <a class="scroll-cue" href="#story">
+                <span></span> Scroll to explore
+            </a>
+        </section>
+
+        <section class="intro section-wrap" id="story">
+            <p class="eyebrow">A different kind of starting point</p>
+            <div class="intro-grid">
+                <h2>Small steps.<br><span>Big energy.</span></h2>
+                <p>
+                    Life gets brighter when you have the space to think clearly,
+                    try something new, and find your own way forward. That's
+                    what we're here for.
+                </p>
+            </div>
+        </section>
+
+        <section class="offerings section-wrap" id="offerings">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">A few ways to begin</p>
+                    <h2>Make it a good one.</h2>
+                </div>
+                <p>
+                    Pick a direction, follow your curiosity, and see where it
+                    takes you.
+                </p>
+            </div>
+
+            <div class="card-grid">
+                <article class="feature-card card-lilac">
+                    <span class="card-icon">✳</span>
+                    <p class="card-kicker">01 / Find your spark</p>
+                    <h3>Ideas with<br>room to grow.</h3>
+                    <a href="#contact" aria-label="Learn about ideas">
+                        Let's explore <span>↗</span>
+                    </a>
+                    <span class="card-decoration" aria-hidden="true">✿</span>
+                </article>
+
+                <article class="feature-card card-peach">
+                    <span class="card-icon">↗</span>
+                    <p class="card-kicker">02 / Make a move</p>
+                    <h3>Turn someday<br>into today.</h3>
+                    <a href="#contact" aria-label="Learn about taking action">
+                        Let's get going <span>↗</span>
+                    </a>
+                    <span class="card-decoration card-sun" aria-hidden="true">☼</span>
+                </article>
+
+                <article class="feature-card card-green">
+                    <span class="card-icon">♡</span>
+                    <p class="card-kicker">03 / Keep it yours</p>
+                    <h3>Your pace.<br>Your kind of good.</h3>
+                    <a href="#contact" aria-label="Learn about your own path">
+                        Find your way <span>↗</span>
+                    </a>
+                    <span class="card-decoration card-heart" aria-hidden="true">♡</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact section-wrap" id="contact">
+            <div>
+                <p class="eyebrow">Your next chapter starts here</p>
+                <h2>Let's make something<br><span>good happen.</span></h2>
+            </div>
+
+            <button class="button button-light" id="hello-button" type="button">
+                Send a little hello <span aria-hidden="true">↗</span>
+            </button>
+            <span class="contact-doodle" aria-hidden="true">✳</span>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="#home">
+            <span class="brand-mark">b</span> brightside
+        </a>
+        <p>Made for brighter beginnings.</p>
+        <span>© <span id="year"></span> Brightside Studio</span>
+    </footer>
 </body>
 </html>
